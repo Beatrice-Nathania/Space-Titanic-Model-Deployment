@@ -1,0 +1,23 @@
+artifact_path: file:C:/BetrisN/Kuliah/Sems 4/Model Deployment/Deploy Model/mlruns/1/models/m-f78f04f2ecef4291a4796b0234b261e4/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-f78f04f2ecef4291a4796b0234b261e4
+model_size_bytes: 964
+model_uuid: m-f78f04f2ecef4291a4796b0234b261e4
+prompts: null
+run_id: 52f1fa477ddc418b85bdbad054b24e67
+utc_time_created: '2026-03-10 14:00:47.695924'
